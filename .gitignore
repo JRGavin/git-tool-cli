@@ -1,0 +1,35 @@
+# PyInstaller 构建文件
+/build/
+/dist/
+/*.spec
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 本地配置文件（用户个人的配置，不应提交）
+config.ini
+/.config/
+git_tool/config.ini
+git_tool/.config/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 截图目录（可选，如果包含在版本控制中请注释）
+/screenshots/
+
+# 临时文件
+*.tmp
+*.temp

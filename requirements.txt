@@ -1,0 +1,5 @@
+click
+requests
+PyInstaller
+questionary
+cryptography
